@@ -1,0 +1,86 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Java / Maven
+target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Secrets
+.env
+*.env
+*.key
+secrets.*
+OPENAI_API_KEY*
+
+# Logs
+*.log
+
+# Build outputs / binaries
+test/**/harness[0-9]*
+test/**/harness
+*.o
+*.so
+*.a
+*.out
+
+# Generated outputs
+demos/**/out/
+demos/**/out_apis/
+fuzzweb/target/
+
+# External libraries / demo checkouts
+demos/cjson/
+demos/libucl/
+demos/libyaml/
+demos/libxml2_latest/
+
+# libxml2 local dependencies and generated outputs
+demos/libxml2/include/
+demos/libxml2/lib/
+demos/libxml2/out/
+demos/libxml2/out_apis/
+
+# Compiled binaries
+test/**/harness*
+*.o
+*.so
+*.a
+*.out
+
+# Fuzzing outputs
+test/**/out_harness*/
+test/**/out_*/
+test/**/crashes/
+test/**/queue/
+test/**/hangs/
+test/**/default/
+test/**/.cur_input
+
+# Windows metadata on WSL
+*:Zone.Identifier
+
+# LLVM coverage binary data
+*.profdata
+*.profraw
+
+# Generated reports / experiment outputs
+test/**/coverage_report/
+test/**/summary_live/
+test/**/summaries/
+test/**/summaries_live/
+test/**/cov_summary_out/
+test/**/header_cov_out/
+test/**/header_cov_unique_out/
+test/**/out.xml
+test/**/fuzz_out.xml
+test/**/cov.json
+test/**/.cmds/

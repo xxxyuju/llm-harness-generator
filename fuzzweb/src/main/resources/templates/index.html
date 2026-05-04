@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Harness Generator</title>
+</head>
+
+<body>
+
+<h1>LLM Harness Generator</h1>
+
+<form action="/run" method="post" th:object="${req}">
+
+<label>Library</label>
+<input type="text" th:field="*{libraryName}" readonly>
+
+<br><br>
+
+<label>Version</label>
+<input type="text" th:field="*{version}">
+
+<br><br>
+
+<button type="submit">Run</button>
+
+</form>
+
+</body>
+</html>

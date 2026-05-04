@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Result</title>
+</head>
+
+<body>
+
+<h2>Execution Result</h2>
+
+<p><b>Library:</b> <span th:text="${libraryName}"></span></p>
+<p><b>Version:</b> <span th:text="${version}"></span></p>
+<p><b>Exit Code:</b> <span th:text="${exitCode}"></span></p>
+
+<h3>Log</h3>
+
+<pre th:text="${log}"></pre>
+
+<h3>Generated Files</h3>
+
+<div th:each="f : ${files}">
+<h4 th:text="${f.name}"></h4>
+<pre th:text="${f.content}"></pre>
+</div>
+
+<br>
+<a href="/">Back</a>
+
+</body>
+</html>
